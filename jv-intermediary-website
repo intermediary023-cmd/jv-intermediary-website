@@ -1,0 +1,7 @@
+echo "# jv-intermediary-website" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/intermediary023-cmd/jv-intermediary-website.git
+ git push -u origin main
